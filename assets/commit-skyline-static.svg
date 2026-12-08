@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="title description">
   <title id="title">GitHub skyline — andrei-gromov</title>
-  <desc id="description">andrei-gromov: 2164 contributions. Longest streak 52 days. Current streak 0 days. 2025-12-08 to 2026-12-07, UTC.</desc>
+  <desc id="description">andrei-gromov: 2179 contributions. Longest streak 52 days. Current streak 2 days. 2025-12-09 to 2026-12-08, UTC.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; font-variant-numeric: tabular-nums; }
     .still { display: inline; }
@@ -11,8 +11,7 @@
   <text x="970" y="39" font-size="11" fill="#9198a1" text-anchor="end" letter-spacing="1.4">LAST 365 DAYS</text>
   <rect x="24.5" y="72.5" width="951" height="581" rx="10" fill="none" stroke="#30363d"/>
   <text x="46" y="103" font-size="12" fill="#9198a1" >@andrei-gromov</text>
-  <g class="still"><g><polygon points="162.5,110.5 175.1,117.6 175.1,114.3 162.5,107.2" fill="#1c2026"></polygon><polygon points="187.8,110.5 175.1,117.6 175.1,114.3 187.8,107.2" fill="#161a1f"></polygon><polygon points="175.1,100.1 187.8,107.2 175.1,114.3 162.5,107.2" fill="#21262d"></polygon></g>
-<g><polygon points="190.6,110.5 203.3,117.6 203.3,114.3 190.6,107.2" fill="#1c2026"></polygon><polygon points="215.9,110.5 203.3,117.6 203.3,114.3 215.9,107.2" fill="#161a1f"></polygon><polygon points="203.3,100.1 215.9,107.2 203.3,114.3 190.6,107.2" fill="#21262d"></polygon></g>
+  <g class="still"><g><polygon points="190.6,110.5 203.3,117.6 203.3,114.3 190.6,107.2" fill="#1c2026"></polygon><polygon points="215.9,110.5 203.3,117.6 203.3,114.3 215.9,107.2" fill="#161a1f"></polygon><polygon points="203.3,100.1 215.9,107.2 203.3,114.3 190.6,107.2" fill="#21262d"></polygon></g>
 <g><polygon points="148.4,118.4 161.1,125.5 161.1,122.2 148.4,115.1" fill="#1c2026"></polygon><polygon points="173.7,118.4 161.1,125.5 161.1,122.2 173.7,115.1" fill="#161a1f"></polygon><polygon points="161.1,108.0 173.7,115.1 161.1,122.2 148.4,115.1" fill="#21262d"></polygon></g>
 <g><polygon points="176.5,118.4 189.2,125.5 189.2,122.2 176.5,115.1" fill="#1c2026"></polygon><polygon points="201.9,118.4 189.2,125.5 189.2,122.2 201.9,115.1" fill="#161a1f"></polygon><polygon points="189.2,108.0 201.9,115.1 189.2,122.2 176.5,115.1" fill="#21262d"></polygon></g>
 <g><polygon points="204.7,118.4 217.3,125.5 217.3,122.2 204.7,115.1" fill="#1c2026"></polygon><polygon points="230.0,118.4 217.3,125.5 217.3,122.2 230.0,115.1" fill="#161a1f"></polygon><polygon points="217.3,108.0 230.0,115.1 217.3,122.2 204.7,115.1" fill="#21262d"></polygon></g>
@@ -365,11 +364,12 @@
 <g><polygon points="809.4,519.4 822.0,526.5 822.0,494.3 809.4,487.2" fill="#208b37"></polygon><polygon points="834.7,519.4 822.0,526.5 822.0,494.3 834.7,487.2" fill="#1a712c"></polygon><polygon points="822.0,480.1 834.7,487.2 822.0,494.3 809.4,487.2" fill="#26a641"></polygon></g>
 <g><polygon points="837.5,519.4 850.2,526.5 850.2,510.9 837.5,503.8" fill="#0c3922"></polygon><polygon points="862.8,519.4 850.2,526.5 850.2,510.9 862.8,503.8" fill="#0a2e1c"></polygon><polygon points="850.2,496.7 862.8,503.8 850.2,510.9 837.5,503.8" fill="#0e4429"></polygon></g>
 <g><polygon points="865.6,519.4 878.3,526.5 878.3,514.9 865.6,507.8" fill="#0c3922"></polygon><polygon points="891.0,519.4 878.3,526.5 878.3,514.9 891.0,507.8" fill="#0a2e1c"></polygon><polygon points="878.3,500.7 891.0,507.8 878.3,514.9 865.6,507.8" fill="#0e4429"></polygon></g>
-<g><polygon points="893.8,519.4 906.4,526.5 906.4,523.2 893.8,516.1" fill="#1c2026"></polygon><polygon points="919.1,519.4 906.4,526.5 906.4,523.2 919.1,516.1" fill="#161a1f"></polygon><polygon points="906.4,509.1 919.1,516.1 906.4,523.2 893.8,516.1" fill="#21262d"></polygon></g>
+<g><polygon points="893.8,519.4 906.4,526.5 906.4,509.3 893.8,502.3" fill="#005c2a"></polygon><polygon points="919.1,519.4 906.4,526.5 906.4,509.3 919.1,502.3" fill="#004a22"></polygon><polygon points="906.4,495.2 919.1,502.3 906.4,509.3 893.8,502.3" fill="#006d32"></polygon></g>
 <g><polygon points="767.2,527.3 779.9,534.4 779.9,523.6 767.2,516.6" fill="#0c3922"></polygon><polygon points="792.5,527.3 779.9,534.4 779.9,523.6 792.5,516.6" fill="#0a2e1c"></polygon><polygon points="779.9,509.5 792.5,516.6 779.9,523.6 767.2,516.6" fill="#0e4429"></polygon></g>
 <g><polygon points="795.3,527.3 808.0,534.4 808.0,514.3 795.3,507.2" fill="#005c2a"></polygon><polygon points="820.6,527.3 808.0,534.4 808.0,514.3 820.6,507.2" fill="#004a22"></polygon><polygon points="808.0,500.1 820.6,507.2 808.0,514.3 795.3,507.2" fill="#006d32"></polygon></g>
 <g><polygon points="823.5,527.3 836.1,534.4 836.1,476.9 823.5,469.9" fill="#30b146"></polygon><polygon points="848.8,527.3 836.1,534.4 836.1,476.9 848.8,469.9" fill="#278f38"></polygon><polygon points="836.1,462.8 848.8,469.9 836.1,476.9 823.5,469.9" fill="#39d353"></polygon></g>
 <g><polygon points="851.6,527.3 864.2,534.4 864.2,531.1 851.6,524.0" fill="#1c2026"></polygon><polygon points="876.9,527.3 864.2,534.4 864.2,531.1 876.9,524.0" fill="#161a1f"></polygon><polygon points="864.2,516.9 876.9,524.0 864.2,531.1 851.6,524.0" fill="#21262d"></polygon></g>
+<g><polygon points="879.7,527.3 892.4,534.4 892.4,524.5 879.7,517.5" fill="#0c3922"></polygon><polygon points="905.0,527.3 892.4,534.4 892.4,524.5 905.0,517.5" fill="#0a2e1c"></polygon><polygon points="892.4,510.4 905.0,517.5 892.4,524.5 879.7,517.5" fill="#0e4429"></polygon></g>
 <g><polygon points="781.3,535.2 793.9,542.3 793.9,539.0 781.3,531.9" fill="#1c2026"></polygon><polygon points="806.6,535.2 793.9,542.3 793.9,539.0 806.6,531.9" fill="#161a1f"></polygon><polygon points="793.9,524.8 806.6,531.9 793.9,539.0 781.3,531.9" fill="#21262d"></polygon></g>
 <g><polygon points="809.4,535.2 822.0,542.3 822.0,516.6 809.4,509.5" fill="#208b37"></polygon><polygon points="834.7,535.2 822.0,542.3 822.0,516.6 834.7,509.5" fill="#1a712c"></polygon><polygon points="822.0,502.4 834.7,509.5 822.0,516.6 809.4,509.5" fill="#26a641"></polygon></g>
 <g><polygon points="837.5,535.2 850.2,542.3 850.2,496.4 837.5,489.3" fill="#30b146"></polygon><polygon points="862.8,535.2 850.2,542.3 850.2,496.4 862.8,489.3" fill="#278f38"></polygon><polygon points="850.2,482.3 862.8,489.3 850.2,496.4 837.5,489.3" fill="#39d353"></polygon></g>
@@ -379,8 +379,8 @@
   
   <g class="still"><g text-anchor="end">
     <text x="949" y="133" font-size="13" fill="#9198a1" >1 year total</text>
-    <text x="949" y="179" fill="#ff934f" font-size="44" font-weight="600">2,164<tspan fill="#e6edf3" font-size="15" font-weight="400"> contributions</tspan></text>
-    <text x="949" y="202" font-size="12" fill="#9198a1" >Dec 8, 2025 – Dec 7, 2026</text>
+    <text x="949" y="179" fill="#ff934f" font-size="44" font-weight="600">2,179<tspan fill="#e6edf3" font-size="15" font-weight="400"> contributions</tspan></text>
+    <text x="949" y="202" font-size="12" fill="#9198a1" >Dec 9, 2025 – Dec 8, 2026</text>
   </g><g text-anchor="end">
     <text x="949" y="239" font-size="13" fill="#9198a1" >Busiest day</text>
     <text x="949" y="285" fill="#ff934f" font-size="44" font-weight="600">206<tspan fill="#e6edf3" font-size="15" font-weight="400"> contributions</tspan></text>
@@ -391,12 +391,12 @@
     <text x="48" y="489" font-size="12" fill="#9198a1" >Sep 30 – Nov 20</text>
   </g><g text-anchor="start">
     <text x="48" y="525" font-size="13" fill="#9198a1" >Current streak</text>
-    <text x="48" y="571" fill="#ff934f" font-size="44" font-weight="600">0<tspan fill="#e6edf3" font-size="15" font-weight="400"> days</tspan></text>
-    <text x="48" y="594" font-size="12" fill="#9198a1" >No active days</text>
+    <text x="48" y="571" fill="#ff934f" font-size="44" font-weight="600">2<tspan fill="#e6edf3" font-size="15" font-weight="400"> days</tspan></text>
+    <text x="48" y="594" font-size="12" fill="#9198a1" >Dec 7 – Dec 8</text>
   </g></g>
   
   <path d="M44 612H956" stroke="#30363d"/>
-  <text x="46" y="638" font-size="11" fill="#9198a1" >Updated Dec 7, 2026 · UTC</text>
+  <text x="46" y="638" font-size="11" fill="#9198a1" >Updated Dec 8, 2026 · UTC</text>
   <text x="784" y="638" font-size="11" fill="#9198a1" >Less</text>
   <rect x="818" y="627" width="12" height="12" rx="2" fill="#21262d"/><rect x="836" y="627" width="12" height="12" rx="2" fill="#0e4429"/><rect x="854" y="627" width="12" height="12" rx="2" fill="#006d32"/><rect x="872" y="627" width="12" height="12" rx="2" fill="#26a641"/><rect x="890" y="627" width="12" height="12" rx="2" fill="#39d353"/>
   <text x="921" y="638" font-size="11" fill="#9198a1" >More</text>
