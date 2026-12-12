@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="title description">
   <title id="title">GitHub skyline — andrei-gromov</title>
-  <desc id="description">andrei-gromov: 2229 contributions. Longest streak 52 days. Current streak 2 days. 2025-12-12 to 2026-12-11, UTC.</desc>
+  <desc id="description">andrei-gromov: 2229 contributions. Longest streak 52 days. Current streak 2 days. 2025-12-13 to 2026-12-12, UTC.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; font-variant-numeric: tabular-nums; }
     .still { display: inline; }
@@ -21,7 +21,6 @@
 <g><polygon points="176.5,134.1 189.2,141.2 189.2,137.9 176.5,130.8" fill="#1c2026"></polygon><polygon points="201.9,134.1 189.2,141.2 189.2,137.9 201.9,130.8" fill="#161a1f"></polygon><polygon points="189.2,123.7 201.9,130.8 189.2,137.9 176.5,130.8" fill="#21262d"></polygon></g>
 <g><polygon points="204.7,134.1 217.3,141.2 217.3,114.2 204.7,107.1" fill="#208b37"></polygon><polygon points="230.0,134.1 217.3,141.2 217.3,114.2 230.0,107.1" fill="#1a712c"></polygon><polygon points="217.3,100.0 230.0,107.1 217.3,114.2 204.7,107.1" fill="#26a641"></polygon></g>
 <g><polygon points="232.8,134.1 245.5,141.2 245.5,137.9 232.8,130.8" fill="#1c2026"></polygon><polygon points="258.1,134.1 245.5,141.2 245.5,137.9 258.1,130.8" fill="#161a1f"></polygon><polygon points="245.5,123.7 258.1,130.8 245.5,137.9 232.8,130.8" fill="#21262d"></polygon></g>
-<g><polygon points="106.2,142.0 118.9,149.1 118.9,145.8 106.2,138.7" fill="#1c2026"></polygon><polygon points="131.5,142.0 118.9,149.1 118.9,145.8 131.5,138.7" fill="#161a1f"></polygon><polygon points="118.9,131.6 131.5,138.7 118.9,145.8 106.2,138.7" fill="#21262d"></polygon></g>
 <g><polygon points="134.4,142.0 147.0,149.1 147.0,145.8 134.4,138.7" fill="#1c2026"></polygon><polygon points="159.7,142.0 147.0,149.1 147.0,145.8 159.7,138.7" fill="#161a1f"></polygon><polygon points="147.0,131.6 159.7,138.7 147.0,145.8 134.4,138.7" fill="#21262d"></polygon></g>
 <g><polygon points="162.5,142.0 175.1,149.1 175.1,145.8 162.5,138.7" fill="#1c2026"></polygon><polygon points="187.8,142.0 175.1,149.1 175.1,145.8 187.8,138.7" fill="#161a1f"></polygon><polygon points="175.1,131.6 187.8,138.7 175.1,145.8 162.5,138.7" fill="#21262d"></polygon></g>
 <g><polygon points="190.6,142.0 203.3,149.1 203.3,145.8 190.6,138.7" fill="#1c2026"></polygon><polygon points="215.9,142.0 203.3,149.1 203.3,145.8 215.9,138.7" fill="#161a1f"></polygon><polygon points="203.3,131.6 215.9,138.7 203.3,145.8 190.6,138.7" fill="#21262d"></polygon></g>
@@ -375,12 +374,13 @@
 <g><polygon points="823.5,543.0 836.1,550.1 836.1,518.5 823.5,511.4" fill="#30b146"></polygon><polygon points="848.8,543.0 836.1,550.1 836.1,518.5 848.8,511.4" fill="#278f38"></polygon><polygon points="836.1,504.3 848.8,511.4 836.1,518.5 823.5,511.4" fill="#39d353"></polygon></g>
 <g><polygon points="851.6,543.0 864.2,550.1 864.2,533.7 851.6,526.6" fill="#005c2a"></polygon><polygon points="876.9,543.0 864.2,550.1 864.2,533.7 876.9,526.6" fill="#004a22"></polygon><polygon points="864.2,519.5 876.9,526.6 864.2,533.7 851.6,526.6" fill="#006d32"></polygon></g>
 <g><polygon points="809.4,550.9 822.0,558.0 822.0,554.7 809.4,547.6" fill="#1c2026"></polygon><polygon points="834.7,550.9 822.0,558.0 822.0,554.7 834.7,547.6" fill="#161a1f"></polygon><polygon points="822.0,540.5 834.7,547.6 822.0,554.7 809.4,547.6" fill="#21262d"></polygon></g>
-<g><polygon points="837.5,550.9 850.2,558.0 850.2,527.0 837.5,519.9" fill="#208b37"></polygon><polygon points="862.8,550.9 850.2,558.0 850.2,527.0 862.8,519.9" fill="#1a712c"></polygon><polygon points="850.2,512.8 862.8,519.9 850.2,527.0 837.5,519.9" fill="#26a641"></polygon></g><text x="86.5" y="160.1" font-size="11" fill="#9198a1">Dec</text><text x="128.7" y="183.7" font-size="11" fill="#9198a1">Jan</text><text x="199.0" y="223.0" font-size="11" fill="#9198a1">Feb</text><text x="255.3" y="254.4" font-size="11" fill="#9198a1">Mar</text><text x="311.6" y="285.9" font-size="11" fill="#9198a1">Apr</text><text x="367.8" y="317.3" font-size="11" fill="#9198a1">May</text><text x="438.1" y="356.7" font-size="11" fill="#9198a1">Jun</text><text x="494.4" y="388.1" font-size="11" fill="#9198a1">Jul</text><text x="550.6" y="419.6" font-size="11" fill="#9198a1">Aug</text><text x="620.9" y="458.9" font-size="11" fill="#9198a1">Sep</text><text x="677.2" y="490.4" font-size="11" fill="#9198a1">Oct</text><text x="747.5" y="529.7" font-size="11" fill="#9198a1">Nov</text><text x="803.8" y="561.1" font-size="11" fill="#9198a1">Dec</text></g>
+<g><polygon points="837.5,550.9 850.2,558.0 850.2,527.0 837.5,519.9" fill="#208b37"></polygon><polygon points="862.8,550.9 850.2,558.0 850.2,527.0 862.8,519.9" fill="#1a712c"></polygon><polygon points="850.2,512.8 862.8,519.9 850.2,527.0 837.5,519.9" fill="#26a641"></polygon></g>
+<g><polygon points="823.5,558.8 836.1,565.8 836.1,562.5 823.5,555.5" fill="#1c2026"></polygon><polygon points="848.8,558.8 836.1,565.8 836.1,562.5 848.8,555.5" fill="#161a1f"></polygon><polygon points="836.1,548.4 848.8,555.5 836.1,562.5 823.5,555.5" fill="#21262d"></polygon></g><text x="86.5" y="160.1" font-size="11" fill="#9198a1">Dec</text><text x="128.7" y="183.7" font-size="11" fill="#9198a1">Jan</text><text x="199.0" y="223.0" font-size="11" fill="#9198a1">Feb</text><text x="255.3" y="254.4" font-size="11" fill="#9198a1">Mar</text><text x="311.6" y="285.9" font-size="11" fill="#9198a1">Apr</text><text x="367.8" y="317.3" font-size="11" fill="#9198a1">May</text><text x="438.1" y="356.7" font-size="11" fill="#9198a1">Jun</text><text x="494.4" y="388.1" font-size="11" fill="#9198a1">Jul</text><text x="550.6" y="419.6" font-size="11" fill="#9198a1">Aug</text><text x="620.9" y="458.9" font-size="11" fill="#9198a1">Sep</text><text x="677.2" y="490.4" font-size="11" fill="#9198a1">Oct</text><text x="747.5" y="529.7" font-size="11" fill="#9198a1">Nov</text><text x="803.8" y="561.1" font-size="11" fill="#9198a1">Dec</text></g>
   
   <g class="still"><g text-anchor="end">
     <text x="949" y="133" font-size="13" fill="#9198a1" >1 year total</text>
     <text x="949" y="179" fill="#ff934f" font-size="44" font-weight="600">2,229<tspan fill="#e6edf3" font-size="15" font-weight="400"> contributions</tspan></text>
-    <text x="949" y="202" font-size="12" fill="#9198a1" >Dec 12, 2025 – Dec 11, 2026</text>
+    <text x="949" y="202" font-size="12" fill="#9198a1" >Dec 13, 2025 – Dec 12, 2026</text>
   </g><g text-anchor="end">
     <text x="949" y="239" font-size="13" fill="#9198a1" >Busiest day</text>
     <text x="949" y="285" fill="#ff934f" font-size="44" font-weight="600">206<tspan fill="#e6edf3" font-size="15" font-weight="400"> contributions</tspan></text>
@@ -396,7 +396,7 @@
   </g></g>
   
   <path d="M44 612H956" stroke="#30363d"/>
-  <text x="46" y="638" font-size="11" fill="#9198a1" >Updated Dec 11, 2026 · UTC</text>
+  <text x="46" y="638" font-size="11" fill="#9198a1" >Updated Dec 12, 2026 · UTC</text>
   <text x="784" y="638" font-size="11" fill="#9198a1" >Less</text>
   <rect x="818" y="627" width="12" height="12" rx="2" fill="#21262d"/><rect x="836" y="627" width="12" height="12" rx="2" fill="#0e4429"/><rect x="854" y="627" width="12" height="12" rx="2" fill="#006d32"/><rect x="872" y="627" width="12" height="12" rx="2" fill="#26a641"/><rect x="890" y="627" width="12" height="12" rx="2" fill="#39d353"/>
   <text x="921" y="638" font-size="11" fill="#9198a1" >More</text>
