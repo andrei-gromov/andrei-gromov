@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="title description">
   <title id="title">GitHub skyline — andrei-gromov</title>
-  <desc id="description">andrei-gromov: 2315 contributions. Longest streak 52 days. Current streak 0 days. 2025-12-22 to 2026-12-21, UTC.</desc>
+  <desc id="description">andrei-gromov: 2318 contributions. Longest streak 52 days. Current streak 1 days. 2025-12-22 to 2026-12-21, UTC.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; font-variant-numeric: tabular-nums; }
     .still { display: inline; }
@@ -365,7 +365,7 @@
 <g><polygon points="799.6,521.4 811.8,528.2 811.8,483.8 799.6,477.0" fill="#30b146"></polygon><polygon points="824.1,521.4 811.8,528.2 811.8,483.8 824.1,477.0" fill="#278f38"></polygon><polygon points="811.8,470.1 824.1,477.0 811.8,483.8 799.6,477.0" fill="#39d353"></polygon></g>
 <g><polygon points="826.8,521.4 839.1,528.2 839.1,525.0 826.8,518.2" fill="#1c2026"></polygon><polygon points="851.3,521.4 839.1,528.2 839.1,525.0 851.3,518.2" fill="#161a1f"></polygon><polygon points="839.1,511.3 851.3,518.2 839.1,525.0 826.8,518.2" fill="#21262d"></polygon></g>
 <g><polygon points="854.0,521.4 866.3,528.2 866.3,509.4 854.0,502.6" fill="#005c2a"></polygon><polygon points="878.6,521.4 866.3,528.2 866.3,509.4 878.6,502.6" fill="#004a22"></polygon><polygon points="866.3,495.7 878.6,502.6 866.3,509.4 854.0,502.6" fill="#006d32"></polygon></g>
-<g><polygon points="881.3,521.4 893.5,528.2 893.5,525.0 881.3,518.2" fill="#1c2026"></polygon><polygon points="905.8,521.4 893.5,528.2 893.5,525.0 905.8,518.2" fill="#161a1f"></polygon><polygon points="893.5,511.3 905.8,518.2 893.5,525.0 881.3,518.2" fill="#21262d"></polygon></g>
+<g><polygon points="881.3,521.4 893.5,528.2 893.5,518.7 881.3,511.8" fill="#0c3922"></polygon><polygon points="905.8,521.4 893.5,528.2 893.5,518.7 905.8,511.8" fill="#0a2e1c"></polygon><polygon points="893.5,505.0 905.8,511.8 893.5,518.7 881.3,511.8" fill="#0e4429"></polygon></g>
 <g><polygon points="758.7,529.0 771.0,535.8 771.0,532.6 758.7,525.8" fill="#1c2026"></polygon><polygon points="783.2,529.0 771.0,535.8 771.0,532.6 783.2,525.8" fill="#161a1f"></polygon><polygon points="771.0,518.9 783.2,525.8 771.0,532.6 758.7,525.8" fill="#21262d"></polygon></g>
 <g><polygon points="786.0,529.0 798.2,535.8 798.2,505.2 786.0,498.4" fill="#30b146"></polygon><polygon points="810.5,529.0 798.2,535.8 798.2,505.2 810.5,498.4" fill="#278f38"></polygon><polygon points="798.2,491.5 810.5,498.4 798.2,505.2 786.0,498.4" fill="#39d353"></polygon></g>
 <g><polygon points="813.2,529.0 825.4,535.8 825.4,519.9 813.2,513.1" fill="#005c2a"></polygon><polygon points="837.7,529.0 825.4,535.8 825.4,519.9 837.7,513.1" fill="#004a22"></polygon><polygon points="825.4,506.2 837.7,513.1 825.4,519.9 813.2,513.1" fill="#006d32"></polygon></g>
@@ -379,7 +379,7 @@
   
   <g class="still"><g text-anchor="end">
     <text x="949" y="133" font-size="13" fill="#9198a1" >1 year total</text>
-    <text x="949" y="179" fill="#ff934f" font-size="44" font-weight="600">2,315<tspan fill="#e6edf3" font-size="15" font-weight="400"> contributions</tspan></text>
+    <text x="949" y="179" fill="#ff934f" font-size="44" font-weight="600">2,318<tspan fill="#e6edf3" font-size="15" font-weight="400"> contributions</tspan></text>
     <text x="949" y="202" font-size="12" fill="#9198a1" >Dec 22, 2025 – Dec 21, 2026</text>
   </g><g text-anchor="end">
     <text x="949" y="239" font-size="13" fill="#9198a1" >Busiest day</text>
@@ -391,8 +391,8 @@
     <text x="48" y="489" font-size="12" fill="#9198a1" >Sep 30 – Nov 20</text>
   </g><g text-anchor="start">
     <text x="48" y="525" font-size="13" fill="#9198a1" >Current streak</text>
-    <text x="48" y="571" fill="#ff934f" font-size="44" font-weight="600">0<tspan fill="#e6edf3" font-size="15" font-weight="400"> days</tspan></text>
-    <text x="48" y="594" font-size="12" fill="#9198a1" >No active days</text>
+    <text x="48" y="571" fill="#ff934f" font-size="44" font-weight="600">1<tspan fill="#e6edf3" font-size="15" font-weight="400"> day</tspan></text>
+    <text x="48" y="594" font-size="12" fill="#9198a1" >Dec 21 – Dec 21</text>
   </g></g>
   
   <path d="M44 612H956" stroke="#30363d"/>
